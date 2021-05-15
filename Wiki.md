@@ -1,0 +1,3 @@
+COWIN is a real charity project that will be constantly evolving. And that begins with undoing the damage done by fraudsters & existing bad actors in the crypto space.
+
+Through the COWIN platform & its utility token COWIN, let’s join a movement to bring prosperity to society & keep sending a part of investments to victims of the COVID19 pandemic. Your small contribution as an investment in the COWIN project can turn covid patients & survivors worst phase of their life can make better. Please spread the word about the COWIN project and token everywhere and join us in our strong fight against COVID19.
